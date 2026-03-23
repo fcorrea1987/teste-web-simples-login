@@ -1,0 +1,6 @@
+{
+  "e2e": {
+    "setupNodeEvents": "",
+    "specPattern": "cypress/e2e/**/*.cy.js"
+  }
+}
